@@ -1,0 +1,5 @@
+path: C:/Users/syapa/OneDrive/Desktop/Alpaca Clasification/project/data
+train: images/train
+val: images/train     # point val to the same folder
+names:
+  0: alpaca
